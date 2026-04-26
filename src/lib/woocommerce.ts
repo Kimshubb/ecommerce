@@ -1,4 +1,9 @@
-import type { WCProduct, WCCategory } from '@/types/woocommerce'
+import type { WCCategory } from '@/types/woocommerce'
+
+type WCProduct = {
+  slug: string
+  categories: Array<{ slug: string }>
+} & Record<string, unknown>
 
 const BASE = process.env.NEXT_PUBLIC_WC_URL
 const KEY   = process.env.WC_CONSUMER_KEY
