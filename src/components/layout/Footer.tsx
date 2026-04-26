@@ -125,6 +125,7 @@ export function Footer() {
           <p className="text-gray-600 text-xs">
             © 2025 Grafine Stores. All rights reserved.
           </p>
+          {/* Payment methods 
           <div className="flex gap-2">
             {['M-PESA', 'VISA', 'MASTERCARD', 'CASH'].map(p => (
               <span key={p}
@@ -133,7 +134,7 @@ export function Footer() {
                 {p}
               </span>
             ))}
-          </div>
+          </div>*/}
         </div>
       </div>
 
